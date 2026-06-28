@@ -1,12 +1,12 @@
 # Python Calculator
 
-A simple calculator module with basic arithmatic operations.
+A simple calculator module with basic arithmetic operations.
 
 ## Features
 
 - Addition
 - Subtraction
-- Multipication
+- Multiplication
 - Division (with zero-division protection)
 
 ## Usage
